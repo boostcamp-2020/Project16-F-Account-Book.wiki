@@ -19,7 +19,7 @@
 <details>
 <summary>1주차</summary>
 
-- [스프린트 계획](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [201116-스프린트계획](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [201117-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/2020-11-17-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9)
 
 </details>
