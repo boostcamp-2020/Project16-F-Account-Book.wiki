@@ -7,7 +7,7 @@
 
 [기술스택](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
 
-[DB 스키마]()  
+[DB 스키마](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)  
 
 [브랜치 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%A3%B0)  
 
