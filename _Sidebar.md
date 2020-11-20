@@ -18,6 +18,7 @@
 
 ## 📚 공부자료모음  
 [TypeScript]()
+
 [MongoDB & Sharding](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/MongoDB-&-Sharding)
 
 ## 📝 회의록
