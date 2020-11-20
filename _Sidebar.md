@@ -21,8 +21,6 @@
 
 [상태관리 라이브러리](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC(redux,mobx,recoil))
 
-[TypeScript]()
-
 [MongoDB & Sharding](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/MongoDB-&-Sharding)
 
 [앵귤러 vs 리액트 vs 뷰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EC%95%B5%EA%B7%A4%EB%9F%AC-VS-%EB%A6%AC%EC%95%A1%ED%8A%B8-VS-%EB%B7%B0)
