@@ -1,6 +1,18 @@
-Welcome to the Project16-F-Account-Book wiki!
+# Project16-F-Account-Book
 
-### 데일리 스크럼
+
+![스크린샷 2020-11-20 오전 10 47 13](https://user-images.githubusercontent.com/17294694/99751194-0f92df00-2b25-11eb-89f9-b41313bf3c27.png)
+
+## 팀원 소개
+
+- **최창희**([@changheedev](https://github.com/changheedev))
+- **정상우**([@sangw3433](https://github.com/sangw3433))
+- **박진용**([@namda-on](https://github.com/namda-on))
+- **박동현**([@parkdit94](https://github.com/parkdit94))
+
+<br>
+
+## 데일리 스크럼
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
@@ -10,8 +22,9 @@ Welcome to the Project16-F-Account-Book wiki!
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 
 
+<br>
 
-### 팀 회고
+## 팀 회고
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
