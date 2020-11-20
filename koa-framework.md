@@ -85,8 +85,6 @@ express 에 적용되는 미들웨어 library 들에 대한 지원이 안됨..
 
 ### Error 에 대한 관리
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/28ffd390-f8a2-4617-92ae-18520487ff9e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/28ffd390-f8a2-4617-92ae-18520487ff9e/Untitled.png)
-
 [https://koajs.com/#ctx-throw-status-msg-properties-](https://koajs.com/#ctx-throw-status-msg-properties-)
 
 ## 기초  사용법
