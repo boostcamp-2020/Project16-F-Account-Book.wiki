@@ -21,6 +21,8 @@
 
 [MongoDB & Sharding](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/MongoDB-&-Sharding)
 
+[앵귤러 vs 리액트 vs 뷰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EC%95%B5%EA%B7%A4%EB%9F%AC-VS-%EB%A6%AC%EC%95%A1%ED%8A%B8-VS-%EB%B7%B0)
+
 ## 📝 회의록
 <details>
 <summary>1주차</summary>
