@@ -3,6 +3,8 @@
 ## 👊 우리팀 소개  
 [그라운드 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%F0%9F%91%8A--%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)  
 
+[브랜치 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%A3%B0)  
+
 
 ## ✈ 프로젝트
 
@@ -11,8 +13,6 @@
 [기술스택 & 아키텍처](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/기술-스택-및-아키텍처)  
 
 [DB 스키마](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)  
-
-[브랜치 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%A3%B0)  
 
 [API docs](https://www.notion.so/API-docs-e5180a6bcedc45f482a4bab55c32572c)
 
