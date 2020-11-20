@@ -34,6 +34,7 @@
 - [201117-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/2020-11-17-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9)
 - [201118-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.18-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [201119-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.19-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [201120-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.20-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 ## 🧶 피어세션  
