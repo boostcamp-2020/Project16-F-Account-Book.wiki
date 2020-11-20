@@ -8,7 +8,7 @@
 
 [프로젝트 기획서](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-[기술스택](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
+[기술스택 & 아키텍처](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/기술-스택-및-아키텍처)  
 
 [DB 스키마](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)  
 
