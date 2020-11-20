@@ -11,6 +11,7 @@
 
 [브랜치 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%A3%B0)  
 
+[API docs](https://www.notion.so/API-docs-e5180a6bcedc45f482a4bab55c32572c)
 
 ## 📚 공부자료모음  
 [TypeScript]()
