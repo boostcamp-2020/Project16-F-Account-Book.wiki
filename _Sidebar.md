@@ -43,7 +43,7 @@
 
 - [201123-스프린트계획](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [201123-회의록](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.23_%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+- [201124-OAuth_구현방식_및_디렉토리구조_논의](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/201124_OAuth_%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D_%EB%B0%8F_%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC%EA%B5%AC%EC%A1%B0_%EB%85%BC%EC%9D%98)
 </details>
 
 <details>
