@@ -50,6 +50,7 @@
 <summary>3주차</summary>
 
 - [201130-스프린트계획](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [201202-가계부내역_상태관리_논의정리](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EB%82%B4%EC%97%AD%EC%9D%98-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC%EC%97%90-%EB%8C%80%ED%95%9C-%EB%85%BC%EC%9D%98)
 </details>
 
 ## 🧶 피어세션  
