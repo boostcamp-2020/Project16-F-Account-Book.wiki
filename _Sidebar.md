@@ -56,5 +56,5 @@
 ## 🧶 피어세션  
 [1주차]()  
 [2주차](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/2%EC%A3%BC%EC%B0%A8)<br>
-[3주차](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/3%EC%A3%BC%EC%B0%A8)
+[3주차](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/3%EC%A3%BC%EC%B0%A8)<br>
 [4주차](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
