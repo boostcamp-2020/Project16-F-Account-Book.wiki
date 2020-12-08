@@ -57,7 +57,7 @@
 <summary>4주차</summary>
 
 - [4주차-스프린트계획](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%EA%B3%84%ED%9A%8D)
-
+- [SMS_Parser_구현_공동회의](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/201208-SMS_Parser_%EA%B5%AC%ED%98%84_%EA%B0%80%EA%B3%84%EB%B6%80%ED%8C%80_%EA%B3%B5%EB%8F%99%ED%9A%8C%EC%9D%98)
 </details>
 
 ## 🧶 피어세션  
