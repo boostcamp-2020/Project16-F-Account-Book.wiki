@@ -1,7 +1,7 @@
 # Project16-F-Account-Book
 
 
-![스크린샷 2020-11-20 오전 10 47 13](https://user-images.githubusercontent.com/17294694/99751194-0f92df00-2b25-11eb-89f9-b41313bf3c27.png)
+![스크린샷 2020-12-13 오후 6 16 39](https://user-images.githubusercontent.com/17294694/102067810-fb4db380-3e3e-11eb-8dbe-1dae81eca342.png)
 
 ## 팀원 소개
 
