@@ -16,6 +16,9 @@
 
 [API docs](https://www.notion.so/API-docs-e5180a6bcedc45f482a4bab55c32572c)
 
+## 🔧 성능최적화
+[트래픽 분산처리](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%ED%8A%B8%EB%9E%98%ED%94%BD-%EB%B6%84%EC%82%B0-%EC%B2%98%EB%A6%AC)
+
 ## 📚 공부자료모음  
 [koa framework](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/koa-framework)
 
