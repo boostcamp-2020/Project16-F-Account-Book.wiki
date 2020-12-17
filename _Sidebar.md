@@ -21,6 +21,8 @@
 
 [Cache](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/Cache)
 
+[스크롤 Lazy-Rendering](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%9E%9C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94)
+
 ## 📚 공부자료모음  
 [koa framework](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/koa-framework)
 
