@@ -32,4 +32,4 @@
 | 22 | [23](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.23_%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%9A%8C%EA%B3%A0) | 24 | [25](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.25-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0) | 26  | [27](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/11.27-%EC%A3%BC%EA%B0%84%ED%8C%80%ED%9A%8C%EA%B3%A0)  | 28  |
 | 29 | 30 | 1 | 2 | 3 | [4](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/4%EC%A3%BC%EC%B0%A8) | 5 |
 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 | 
+| 13 | 14 | 15 | 16 | 17 | [18](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/201218_%ED%8C%80%ED%9A%8C%EA%B3%A0) | 19 | 
