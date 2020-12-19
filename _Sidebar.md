@@ -5,6 +5,7 @@
 
 [브랜치 룰](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%A3%B0)  
 
+[기능 소개]
 
 ## ✈ 프로젝트
 
