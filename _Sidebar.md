@@ -9,7 +9,7 @@
 
 [프로젝트 기획서](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
-[프로젝트 기능 보기](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EA%B8%B0%EB%8A%A5%EC%86%8C%EA%B0%9C)
+[프로젝트 기능 소개](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/%EA%B8%B0%EB%8A%A5%EC%86%8C%EA%B0%9C)
 
 [기술스택 & 아키텍처](https://github.com/boostcamp-2020/Project16-F-Account-Book/wiki/기술-스택-및-아키텍처)  
 
